@@ -61,7 +61,7 @@ Front-end and ERP developer with three years of shipping business software. I bu
 ### GitHub numbers
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSayed01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSayed01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&exclude_repo=FE-Task1,iwan-interiors" alt="Top languages" height="165" />
   <img src="https://streak-stats.demolab.com?user=AhmedSayed01&theme=tokyonight&hide_border=true" alt="Streak" height="165" />
 </p>
 
