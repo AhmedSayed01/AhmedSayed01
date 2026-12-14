@@ -12,6 +12,21 @@ Client names, domains, internal addresses, records and proprietary code are left
 - **Stack:** Python, JavaScript, Jinja, HTML and CSS, SQL, REST APIs, HRMS, Frappe CRM
 - **Approach:** custom apps, DocTypes, scripts, reports, print formats and hooks, never core edits
 
+## Front-end work
+
+The rest of this page is the ERP side of my work. This is the interface side, and all three are live.
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| Schedule Tracker | React 18, Vite, Supabase and Tailwind: auth, weekly dashboard, drag-and-drop schedule editing | [my-schedule-claude.vercel.app](https://my-schedule-claude.vercel.app) |
+| IWAN Interiors | React and Vite marketing site: responsive layout, galleries, contact flow | [iwan-interiors.vercel.app](https://iwan-interiors.vercel.app) |
+| Application form | React and TypeScript: validated multi-section form with cover-image upload | [fe-task1.vercel.app](https://fe-task1.vercel.app) |
+
+- **Interface:** JavaScript (ES6), React, TypeScript, HTML5, CSS3, Bootstrap, responsive layout, forms and state.
+- **Behind it:** ERPNext and Frappe, Python, Jinja, SQL, REST APIs, and the server-side permissions the screens sit on.
+
+Reach me at ahmedsayed2424@hotmail.com or on [LinkedIn](https://linkedin.com/in/ahmed-sayed-aaa282208).
+
 ## What was wrong before
 
 - Standard expense claims did not cover foreign-currency expenses, employee advances, reimbursements and exchange differences in one controlled flow.
