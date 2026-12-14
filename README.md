@@ -1,3 +1,72 @@
+<div align="center">
+
+<h3>Ahmed Sayed</h3>
+<p><b>Front-end &amp; ERP developer &middot; Cairo, Egypt</b></p>
+
+<a href="https://github.com/AhmedSayed01">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=900&color=2575FC&center=true&vCenter=true&width=600&lines=React+%2B+JavaScript+front-end+developer;ERPNext+%26+Frappe+developer;I+build+the+screen+and+the+logic+behind+it" alt="React and ERPNext developer" />
+</a>
+
+<p>
+  <a href="https://linkedin.com/in/ahmed-sayed-aaa282208"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmedsayed2424@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AhmedSayed01&style=for-the-badge&color=2575fc" alt="Profile views" />
+</p>
+
+</div>
+
+---
+
+### About me
+
+Front-end and ERP developer with three years of shipping business software. I build the interface in React and JavaScript, and the logic behind it in ERPNext and Frappe: forms, list views, dashboards, permissions and the server-side rules the screens sit on.
+
+- Currently: Zoho and ERPNext developer at Firnas, Cairo
+- Working in: React, JavaScript, Python
+- Ask me about: multi-currency finance flows, DocType design, or a form that has to survive real users
+
+---
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="ERPNext" />
+  <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+### Featured work
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| [Schedule Tracker](https://github.com/AhmedSayed01/schedule-tracker) | React 18, Vite, Supabase and Tailwind: auth, weekly dashboard, drag-and-drop schedule editing | [demo](https://my-schedule-claude.vercel.app) |
+| [IWAN Interiors](https://github.com/AhmedSayed01/iwan-interiors) | React and Vite marketing site: responsive layout, galleries, contact flow | [demo](https://iwan-interiors.vercel.app) |
+| [Application form](https://github.com/AhmedSayed01/FE-Task1) | React: validated multi-section form with cover-image upload | [demo](https://fe-task1.vercel.app) |
+| [ERPNext v15 case study](https://github.com/AhmedSayed01/AhmedSayed01) | Finance, CRM, HR and permissions work running in production, written up with the decisions behind it | [read](https://github.com/AhmedSayed01/AhmedSayed01) |
+
+---
+
+### GitHub numbers
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSayed01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=AhmedSayed01&theme=tokyonight&hide_border=true" alt="Streak" height="165" />
+</p>
+
+---
+
 # Extending ERPNext v15 for finance, HR, CRM and operations
 
 I am an ERPNext and Frappe developer in Cairo, Egypt. This is a written record of the work I have built and now run in production: finance and multi-currency, HR workflows, meetings, sales documents, CRM naming, permissions, and the support work around all of it.
@@ -11,21 +80,6 @@ Client names, domains, internal addresses, records and proprietary code are left
 - **Environment:** ERPNext and Frappe v15 on Ubuntu, MariaDB 10.11, Nginx, Redis, background workers
 - **Stack:** Python, JavaScript, Jinja, HTML and CSS, SQL, REST APIs, HRMS, Frappe CRM
 - **Approach:** custom apps, DocTypes, scripts, reports, print formats and hooks, never core edits
-
-## Front-end work
-
-The rest of this page is the ERP side of my work. This is the interface side, and all three are live.
-
-| Project | What it is | Live |
-| --- | --- | --- |
-| Schedule Tracker | React 18, Vite, Supabase and Tailwind: auth, weekly dashboard, drag-and-drop schedule editing | [my-schedule-claude.vercel.app](https://my-schedule-claude.vercel.app) |
-| IWAN Interiors | React and Vite marketing site: responsive layout, galleries, contact flow | [iwan-interiors.vercel.app](https://iwan-interiors.vercel.app) |
-| Application form | React and TypeScript: validated multi-section form with cover-image upload | [fe-task1.vercel.app](https://fe-task1.vercel.app) |
-
-- **Interface:** JavaScript (ES6), React, TypeScript, HTML5, CSS3, Bootstrap, responsive layout, forms and state.
-- **Behind it:** ERPNext and Frappe, Python, Jinja, SQL, REST APIs, and the server-side permissions the screens sit on.
-
-Reach me at ahmedsayed2424@hotmail.com or on [LinkedIn](https://linkedin.com/in/ahmed-sayed-aaa282208).
 
 ## What was wrong before
 
@@ -246,3 +300,11 @@ Support work is not a feature list. It is the part that keeps a live system usab
 ## What this does not claim
 
 No core ERPNext or Frappe accounting logic was modified. No performance percentages, cost savings, user counts or business impact are claimed, because none were measured. Results are qualitative. Earlier iterations of the ledger report had accuracy questions, and the version in production is the final tested one, so this page points at that version rather than claiming every earlier attempt was correct.
+
+---
+
+<div align="center">
+
+**Open to front-end and ERP roles, remote or in Cairo.** Reach me at [ahmedsayed2424@hotmail.com](mailto:ahmedsayed2424@hotmail.com).
+
+</div>
